@@ -83,7 +83,8 @@ Los wireframes y las bases de datos cumplen funciones diferentes pero complement
 
 Comprender esta relación permite pasar del diseño visual de una aplicación a la planificación de su funcionamiento interno.
 
-Referencia
+### Referencia
 
-Android Developers. (s. f.). [Cómo guardar datos con SQLite]. Google.
-Cómo guardar datos con SQLite 
+Android Developers. (s. f.). *Cómo guardar datos con SQLite*. Google.  
+https://developer.android.com/training/data-storage/sqlite?hl=es-419
+
