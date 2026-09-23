@@ -16,9 +16,10 @@ SQLite es una herramienta que permite almacenar datos estructurados en una base 
 
 En una aplicación de turnos se podrían guardar datos como:
 
-ID	Fecha	Hora	Servicio
-1	25/09/2026	14:00	Semipermanente
-2	10/10/2026	14:00	Semipermanente
+| ID | Fecha | Hora | Servicio |
+| --- | --- | --- | --- |
+| 1 | 25/09/2026 | 14:00 | Semipermanente |
+| 2 | 10/10/2026 | 14:00 | Semipermanente |
 
 Cada fila representa un turno y las columnas representan los diferentes datos asociados a ese turno.
 
