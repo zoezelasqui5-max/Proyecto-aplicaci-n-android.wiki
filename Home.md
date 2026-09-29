@@ -59,3 +59,27 @@ Durante el desarrollo del proyecto se utilizarán herramientas relacionadas con 
 ## Objetivo del proyecto
 
 El objetivo es desarrollar una aplicación sencilla y organizada que mejore la experiencia de las clientas al reservar sus citas y facilite la gestión de la agenda del emprendimiento.
+
+## Progreso del proyecto – Módulo 5
+
+En este módulo se actualizó el proyecto de la aplicación Android de gestión de turnos, incorporando conceptos de almacenamiento de datos y SQLite. Estos conceptos permitirán organizar y almacenar información relacionada con los turnos de las clientas.
+
+## Registro de cambios (Changelog)
+
+### Cambios pasados
+- Se definió el problema principal que busca resolver la aplicación.
+- Se establecieron los objetivos y las funcionalidades principales.
+- Se diseñaron los primeros wireframes de la aplicación.
+- Se documentó el proyecto mediante GitHub y GitHub Wiki.
+
+### Cambios actuales
+- Se incorporaron conceptos de almacenamiento de datos y SQLite.
+- Se actualizó la documentación del proyecto.
+- Se mantiene la propuesta de permitir la reserva de varios turnos de manera más sencilla.
+
+### Cambios futuros
+- Continuar con el desarrollo de la aplicación en Android Studio.
+- Implementar las funciones principales de reserva y gestión de turnos.
+- Integrar el almacenamiento de los datos de los turnos.
+- Realizar pruebas de funcionamiento y ajustes en la interfaz.
+- Preparar la versión final del proyecto para el Módulo 8.
