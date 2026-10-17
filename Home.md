@@ -83,3 +83,32 @@ En este módulo se actualizó el proyecto de la aplicación Android de gestión 
 - Integrar el almacenamiento de los datos de los turnos.
 - Realizar pruebas de funcionamiento y ajustes en la interfaz.
 - Preparar la versión final del proyecto para el Módulo 8.
+
+## Actualización final – Módulo 8
+
+Durante las últimas semanas se completó el desarrollo de las funcionalidades principales de AgendaDeTurnos utilizando Android Studio y Kotlin.
+
+### Funcionalidades implementadas
+
+- Desarrollo de la pantalla principal de la aplicación.
+- Incorporación de una pantalla para agregar nuevos turnos.
+- Implementación de la consulta de disponibilidad.
+- Desarrollo de la función de reservas recurrentes.
+- Incorporación de una sección para visualizar los turnos registrados.
+- Implementación de la opción para cancelar turnos.
+- Almacenamiento persistente de la información de las reservas.
+
+### Pruebas realizadas
+
+- Ejecución de la aplicación en el emulador de Android Studio.
+- Pruebas de registro y visualización de turnos.
+- Verificación del funcionamiento de las reservas recurrentes.
+- Comprobación del almacenamiento de los turnos.
+- Pruebas de cancelación de reservas.
+
+### Documentación final
+
+- Actualización del repositorio de GitHub.
+- Preparación de la presentación final del proyecto.
+- Elaboración del informe final.
+- Incorporación de los wireframes y documentación del desarrollo.
